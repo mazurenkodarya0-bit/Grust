@@ -1,0 +1,731 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Памятка: Радость, Грусть и Отвращение ребёнка (Выпуск 6)</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            padding: 20px;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            overflow: hidden;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            color: white;
+            padding: 40px 30px;
+            text-align: center;
+        }
+
+        .header h1 {
+            font-size: 2.2em;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+
+        .header p {
+            font-size: 1.1em;
+            opacity: 0.95;
+            font-weight: 300;
+        }
+
+        .content {
+            padding: 40px 30px;
+        }
+
+        .section {
+            margin-bottom: 40px;
+            padding-bottom: 30px;
+            border-bottom: 2px solid #f0f0f0;
+        }
+
+        .section:last-child {
+            border-bottom: none;
+        }
+
+        .section h2 {
+            color: #f5576c;
+            font-size: 1.6em;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 3px solid #f5576c;
+        }
+
+        .section h3 {
+            color: #f093fb;
+            font-size: 1.2em;
+            margin-top: 20px;
+            margin-bottom: 15px;
+            font-weight: 600;
+        }
+
+        .info-box {
+            background: #fff0f5;
+            border-left: 4px solid #f5576c;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 8px;
+            line-height: 1.8;
+        }
+
+        .warning-box {
+            background: #fff5f5;
+            border-left: 4px solid #ff6b6b;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 8px;
+            line-height: 1.8;
+        }
+
+        .success-box {
+            background: #f0fdf4;
+            border-left: 4px solid #22c55e;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 8px;
+            line-height: 1.8;
+        }
+
+        .technique-box {
+            background: white;
+            border: 2px solid #f5576c;
+            border-radius: 10px;
+            padding: 20px;
+            margin: 20px 0;
+        }
+
+        .technique-box h4 {
+            color: #f5576c;
+            font-size: 1.1em;
+            margin-bottom: 15px;
+            font-weight: 600;
+        }
+
+        .technique-box p {
+            margin-bottom: 12px;
+            line-height: 1.8;
+            color: #333;
+        }
+
+        .comparison {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+            margin: 20px 0;
+        }
+
+        .comparison-card {
+            padding: 20px;
+            background: #fff0f5;
+            border-radius: 8px;
+            border-left: 3px solid #f5576c;
+        }
+
+        .comparison-card.right {
+            border-left-color: #22c55e;
+            background: #f0fdf4;
+        }
+
+        .comparison-card h4 {
+            color: #f5576c;
+            margin-bottom: 10px;
+            font-weight: 600;
+        }
+
+        .comparison-card.right h4 {
+            color: #22c55e;
+        }
+
+        .comparison-card p {
+            font-size: 0.95em;
+            color: #555;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            background: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+
+        th {
+            background: #f5576c;
+            color: white;
+            padding: 15px;
+            text-align: left;
+            font-weight: 600;
+        }
+
+        td {
+            padding: 15px;
+            border-bottom: 1px solid #e0e0e0;
+        }
+
+        tr:hover {
+            background: #fff0f5;
+        }
+
+        .step {
+            background: white;
+            border: 2px solid #f5576c;
+            border-radius: 10px;
+            padding: 20px;
+            margin: 20px 0;
+            display: flex;
+            gap: 20px;
+        }
+
+        .step-number {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: #f5576c;
+            color: white;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            font-weight: 700;
+            font-size: 1.3em;
+            flex-shrink: 0;
+        }
+
+        .step-content {
+            flex: 1;
+        }
+
+        .step-content strong {
+            color: #f5576c;
+            font-size: 1.05em;
+        }
+
+        .step-content p {
+            margin-top: 10px;
+            line-height: 1.8;
+            color: #555;
+        }
+
+        .emotion-card {
+            background: white;
+            border: 2px solid #f5576c;
+            border-radius: 10px;
+            padding: 25px;
+            margin: 20px 0;
+        }
+
+        .emotion-card h3 {
+            color: #f5576c;
+            margin-top: 0;
+            font-size: 1.3em;
+        }
+
+        .emotion-card .function {
+            background: #fff0f5;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 15px 0;
+            border-left: 3px solid #f5576c;
+        }
+
+        .emotion-card .mistake {
+            background: #fff5f5;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 15px 0;
+            border-left: 3px solid #ff6b6b;
+        }
+
+        .emotion-card .technique {
+            background: #f0fdf4;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 15px 0;
+            border-left: 3px solid #22c55e;
+        }
+
+        .practice-input {
+            width: 100%;
+            padding: 15px;
+            margin: 15px 0;
+            border: 2px solid #f5576c;
+            border-radius: 8px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            font-size: 1em;
+            resize: vertical;
+            min-height: 80px;
+        }
+
+        .practice-input:focus {
+            outline: none;
+            border-color: #f093fb;
+            box-shadow: 0 0 0 3px rgba(245, 87, 108, 0.1);
+        }
+
+        .send-button {
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            color: white;
+            border: none;
+            padding: 15px 40px;
+            font-size: 1.05em;
+            border-radius: 8px;
+            cursor: pointer;
+            font-weight: 600;
+            transition: transform 0.2s;
+            width: 100%;
+        }
+
+        .send-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px rgba(245, 87, 108, 0.3);
+        }
+
+        .send-button:disabled {
+            opacity: 0.6;
+            cursor: not-allowed;
+        }
+
+        .loading {
+            display: none;
+            text-align: center;
+            padding: 20px;
+            color: #f5576c;
+            font-weight: 600;
+        }
+
+        .loading.show {
+            display: block;
+        }
+
+        .success-message {
+            display: none;
+            background: #f0fdf4;
+            border-left: 4px solid #22c55e;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 8px;
+            color: #16a34a;
+            font-weight: 600;
+            text-align: center;
+        }
+
+        .success-message.show {
+            display: block;
+        }
+
+        .footer {
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            color: white;
+            padding: 30px;
+            text-align: center;
+            font-size: 1.05em;
+        }
+
+        @media (max-width: 768px) {
+            .comparison {
+                grid-template-columns: 1fr;
+            }
+
+            .step {
+                flex-direction: column;
+            }
+
+            .step-number {
+                width: 40px;
+                height: 40px;
+                font-size: 1.1em;
+            }
+
+            .header h1 {
+                font-size: 1.8em;
+            }
+
+            .section h2 {
+                font-size: 1.3em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>💖 Радость, Грусть и Отвращение ребёнка</h1>
+            <p>Памятка к выпуску 6 • Понимаем все эмоции</p>
+        </div>
+
+        <div class="content">
+            <!-- РАЗДЕЛ 1: О ЧЁМ ВЫПУСК -->
+            <div class="section">
+                <h2>📻 О чём этот выпуск</h2>
+
+                <p style="margin-bottom: 15px; line-height: 1.8; font-size: 1.05em;">
+                    Мы говорили про гнев и страх. Теперь разберёмся с эмоциями которые кажутся "простыми" но на самом деле очень важны.
+                </p>
+
+                <div class="info-box">
+                    <strong>Ключевая идея:</strong> Радость, грусть и отвращение — это не просто эмоции. Это инструменты развития. И когда вы валидируете все три — вы даёте ребёнку право быть полностью человеком.
+                </div>
+
+                <p style="margin-top: 20px; line-height: 1.8;">
+                    <strong>Что вы узнаете:</strong><br>
+                    ✅ Почему подавление радости опасно так же как подавление гнева<br>
+                    ✅ Как грусть помогает принимать то что нельзя изменить<br>
+                    ✅ Почему отвращение — это граница защиты ребёнка<br>
+                    ✅ Как разговаривать об эмоциях с ребёнком: активное слушание и Я-сообщения<br>
+                    ✅ Как валидировать чувство и при этом устанавливать границу поведению
+                </p>
+            </div>
+
+            <!-- РАЗДЕЛ 2: ТРИ ЭМОЦИИ -->
+            <div class="section">
+                <h2>💚 Три эмоции в деталях</h2>
+
+                <!-- РАДОСТЬ -->
+                <div class="emotion-card">
+                    <h3>😊 РАДОСТЬ</h3>
+                    
+                    <div class="function">
+                        <strong>Функция радости:</strong> Учит ребёнка что хорошие вещи бывают. Что можно быть живым и экспрессивным. Что его энергия нормальна.
+                    </div>
+
+                    <div class="mistake">
+                        <strong>❌ Основная ошибка родителей:</strong> Подавление радости ("Спокойнее!", "Не перевозбуждайся!"). Это даёт то же сообщение что подавление гнева: "Сильные эмоции плохие."
+                    </div>
+
+                    <div class="technique">
+                        <strong>✅ Что делать:</strong><br>
+                        • Позволить радости быть полной<br>
+                        • Разделить радость вместе ("Я тоже рада!")<br>
+                        • Назвать эмоцию ("Ты так счастлив!")<br>
+                        • Мягко перенаправить энергию перед сном вместо подавления<br>
+                        • Помнить: синхронизация вашей радости с его радостью СТРОИТ его мозг
+                    </div>
+                </div>
+
+                <!-- ГРУСТЬ -->
+                <div class="emotion-card">
+                    <h3>😔 ГРУСТЬ</h3>
+                    
+                    <div class="function">
+                        <strong>Функция грусти:</strong> Это эмоция слабого тона. Она помогает принимать то что нельзя изменить. Когда ребёнок грустит — его организм замедляется и переходит в режим принятия вместо борьбы.
+                    </div>
+
+                    <div class="mistake">
+                        <strong>❌ Основная ошибка родителей:</strong> Попытка "развеселить" ребёнка вместо того чтобы присутствовать рядом. Это говорит: "Твоя грусть мне неприятна. Исправь это."
+                    </div>
+
+                    <div class="technique">
+                        <strong>✅ Что делать:</strong><br>
+                        • Присутствовать молча рядом<br>
+                        • Слушать активно ("Я вижу что ты грустишь")<br>
+                        • Позволить плакать без попыток остановить<br>
+                        • Не объяснять что будет лучше — просто быть<br>
+                        • Знать что грусть пройдёт естественно и это здорово
+                    </div>
+                </div>
+
+                <!-- ОТВРАЩЕНИЕ -->
+                <div class="emotion-card">
+                    <h3>🤢 ОТВРАЩЕНИЕ</h3>
+                    
+                    <div class="function">
+                        <strong>Функция отвращения:</strong> Это граница защиты. "Это не для меня. Это нарушает мои границы." Когда ребёнок говорит "Фу!" к какой-то еде или ситуации — это здоровая граница.
+                    </div>
+
+                    <div class="mistake">
+                        <strong>❌ Основная ошибка родителей:</strong> Игнорирование или высмеивание ("Не будь привередой!", "Все едят, и ты будешь!"). Это говорит: "Твои границы не важны."
+                    </div>
+
+                    <div class="technique">
+                        <strong>✅ Что делать:</strong><br>
+                        • Уважать границы ребёнка<br>
+                        • "Я вижу что тебе это не нравится"<br>
+                        • Постепенное знакомство в безопасности (с вашей поддержкой)<br>
+                        • Преодоление через игру а не через давление<br>
+                        • Помнить: отвращение = граница. Границы это хорошо.
+                    </div>
+                </div>
+            </div>
+
+            <!-- РАЗДЕЛ 3: МИФЫ И ПРАВДА -->
+            <div class="section">
+                <h2>🧠 Мифы о радости, грусти и отвращении</h2>
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th style="width: 45%;">❌ МИФ</th>
+                            <th style="width: 55%;">✅ ПРАВДА</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Если позволю радоваться — перевозбудится и не уснёт</td>
+                            <td>Радость и перевозбуждение это разные состояния. Первое — это здоровье. Второе — переполнение сенсорной информацией. Учитесь различать.</td>
+                        </tr>
+                        <tr>
+                            <td>Радость ребёнка = эгоизм</td>
+                            <td>Здоровый ребёнок который может полностью радоваться — вырастает взрослым который может быть добрым. Потому что он знает как чувствовать себя хорошо.</td>
+                        </tr>
+                        <tr>
+                            <td>Если позволю грустить — упадёт в депрессию</td>
+                            <td>Депрессия это болезнь. Грусть это нормальная эмоция. Когда вы позволяете ребёнку грустить — вы учите его что горе можно пережить в безопасности.</td>
+                        </tr>
+                        <tr>
+                            <td>Грусть это слабость, нужно быть сильным</td>
+                            <td>Настоящая сила это способность чувствовать все эмоции. Плакать — признак здоровья. Сдерживать — признак того что эмоции подавлены.</td>
+                        </tr>
+                        <tr>
+                            <td>Отвращение = привередливость которую нужно исправить</td>
+                            <td>Отвращение это граница. Здоровая граница. Ребёнок который может сказать "Фу!" — вырастет взрослым который может сказать "Нет."</td>
+                        </tr>
+                        <tr>
+                            <td>Все эмоции нужно подавлять чтобы быть хорошим ребёнком</td>
+                            <td>Все эмоции имеют право на существование. Граница это не "нет эмоции" а "нет такого поведения". "Ты можешь злиться. Ты не можешь кусать."</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- РАЗДЕЛ 4: ИНСТРУМЕНТЫ РОДИТЕЛЯ -->
+            <div class="section">
+                <h2>🎯 Два инструмента для общения об эмоциях</h2>
+
+                <p style="margin-bottom: 20px; line-height: 1.8;">Эти два инструмента меняют ВСЁ в разговорах с ребёнком об эмоциях. Используйте их со всеми тремя эмоциями.</p>
+
+                <div class="technique-box">
+                    <h4>1️⃣ АКТИВНОЕ СЛУШАНИЕ</h4>
+                    <p><strong>Это означает:</strong> Вы слышите не только слова. Вы слышите эмоцию которая стоит за словами.</p>
+                    
+                    <p><strong>Как работает:</strong></p>
+                    <p>❌ Ребёнок: "Я не хочу идти в сад!"<br>
+                    Неправильно: "Но сад это хорошо! Там друзья!"<br><br>
+                    ✅ Правильно: "Я вижу что ты не хочешь идти в сад. Мне кажется ты переживаешь. Что произошло?"</p>
+
+                    <p style="margin-top: 15px;"><strong>Почему это работает:</strong> Вы показываете что его чувство важно. Что он может доверять вам. Что вы слышите не просто слова но его переживание.</p>
+
+                    <p style="margin-top: 15px;"><strong>Практика:</strong> Когда ребёнок что-то выражает — сначала слушайте молча. Не перебивайте. Потом повторите что вы услышали: "Ты чувствуешь..." или "Мне кажется ты..."</p>
+                </div>
+
+                <div class="technique-box">
+                    <h4>2️⃣ Я-СООБЩЕНИЯ</h4>
+                    <p><strong>Это означает:</strong> Вы говорите о своём чувстве вместо того чтобы обвинять ребёнка.</p>
+                    
+                    <p><strong>Как работает:</strong></p>
+                    <p>❌ Неправильно: "Ты плохой! Ты кричишь! Ты меня злишь!"<br><br>
+                    ✅ Правильно: "Мне очень больно слышать крик. Когда ты кричишь мне становится страшно. Мне нужно чтобы ты говорил спокойнее."</p>
+
+                    <p style="margin-top: 15px;"><strong>Почему это работает:</strong> Вы не нападаете на ребёнка. Вы показываете свою эмоцию. И при этом устанавливаете границу. Ребёнок учится: эмоции все нормальные. И моя эмоция важна. И мамина эмоция тоже важна.</p>
+
+                    <p style="margin-top: 15px;"><strong>Формула:</strong> "Мне [мое чувство] когда ты [его поведение]. Мне нужно чтобы ты [что вы хотите]."</p>
+                </div>
+            </div>
+
+            <!-- РАЗДЕЛ 5: ДОЛГОСРОЧНО -->
+            <div class="section">
+                <h2>📈 Долгосрочно: Что развивается</h2>
+
+                <div class="comparison">
+                    <div class="comparison-card right">
+                        <h4>1️⃣ Эмоциональная грамотность</h4>
+                        <p>Ребёнок учится распознавать и называть свои эмоции. Это база для эмоционального интеллекта на всю жизнь.</p>
+                    </div>
+                    <div class="comparison-card right">
+                        <h4>2️⃣ Доверие к своему телу</h4>
+                        <p>Вместо "мои чувства неправильные" — "мои чувства информация. Я могу их слышать и действовать."</p>
+                    </div>
+                    <div class="comparison-card right">
+                        <h4>3️⃣ Здоровые отношения</h4>
+                        <p>Ребёнок который может выразить грусть и радость и границы — вырастает взрослым который может быть в здоровых отношениях.</p>
+                    </div>
+                    <div class="comparison-card right">
+                        <h4>4️⃣ Способность просить о помощи</h4>
+                        <p>Ребёнок который знает что его эмоции слышат — вырастает взрослым который просит помощи когда её нужно.</p>
+                    </div>
+                </div>
+
+                <div class="info-box">
+                    <strong>Главное:</strong> Вы даёте ребёнку право быть полностью человеком. Со всеми его чувствами. Со всеми его инстинктами. И со способностью разговаривать об них.
+                </div>
+            </div>
+
+            <!-- РАЗДЕЛ 6: ПРАКТИКА НА НЕДЕЛЮ -->
+            <div class="section">
+                <h2>🎯 Практика на неделю: Выбери одну</h2>
+
+                <p style="margin-bottom: 20px; line-height: 1.8;">Выбери одну практику. Делай её всю неделю. Если сработает — продолжай. Если нет — пробуй следующую. Самое важное это консистентность а не совершенство.</p>
+
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <div class="step-content">
+                        <strong>Разделение радости</strong>
+                        <p>Всю неделю когда ребёнок радуется — активно разделяй эту радость. Прыгай вместе. Смейся. Улыбайся. Дыши с ним. Ваша синхронизация в этот момент строит его мозг. Записывай что произошло — как ребёнок реагирует когда вы "синхронизированы".</p>
+                    </div>
+                </div>
+
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <div class="step-content">
+                        <strong>Присутствие при грусти</strong>
+                        <p>Когда ребёнок грустит вместо того чтобы отвлекать или развеселять — просто сядь рядом. Молча. Не говори что будет лучше. Просто будь. Положи руку на его спину если он позволяет. Дыши спокойно. Это ваш якорь для его нервной системы.</p>
+                    </div>
+                </div>
+
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <div class="step-content">
+                        <strong>Активное слушание</strong>
+                        <p>Выбери один момент в день когда ребёнок выражает эмоцию. Попробуй активное слушание: "Я вижу что ты [эмоция]. Расскажи мне что произошло?" Потом просто слушай. Не перебивай. Не давай советы. Просто слушай.</p>
+                    </div>
+                </div>
+
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <div class="step-content">
+                        <strong>Я-сообщения вместо обвинений</strong>
+                        <p>Когда ребёнок делает что-то что вас расстраивает — попробуй Я-сообщение. "Мне больно когда ты кричишь" вместо "Ты плохой когда кричишь". Записывай как это меняет разговор. Обычно он сразу становится мягче.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- РАЗДЕЛ 7: ОТЗЫВ -->
+            <div class="section">
+                <h2>✨ Тебе понравился выпуск?</h2>
+
+                <p style="margin-bottom: 20px; font-size: 1.05em; color: #333;">Твой отзыв помогает развивать канал и помогает другим мамам найти нужный контент. Спасибо что со мной! 💜</p>
+
+                <div class="success-message" id="successMessage">
+                    ✅ Спасибо! Твой отзыв отправлен. Это очень помогает каналу.
+                </div>
+
+                <form id="feedbackForm" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%); color: white; padding: 30px; border-radius: 10px; margin: 30px 0;">
+                    <h3 style="text-align: center; margin-bottom: 20px;">Напиши одно предложение:</h3>
+                    
+                    <p style="text-align: center; margin-bottom: 15px; font-weight: 600;">Какая техника показалась тебе самой полезной?</p>
+                    <textarea class="practice-input" id="helpful" placeholder="Например: 'Активное слушание — сразу видно что ребёнок расслабляется' или 'Я-сообщения помогли мне перестать кричать на ребёнка'" required></textarea>
+                    
+                    <p style="text-align: center; margin-bottom: 15px; font-weight: 600; margin-top: 20px;">Что ты попробуешь делать по-другому?</p>
+                    <textarea class="practice-input" id="change" placeholder="Например: 'Буду разделять радость ребёнка вместо подавления' или 'Буду просто сидеть рядом когда ребёнок грустит'" required></textarea>
+                    
+                    <button type="submit" class="send-button" id="sendButton">Отправить отзыв</button>
+                    <div class="loading" id="loadingSpinner">⏳ Отправляю...</div>
+                </form>
+
+                <div class="info-box" style="text-align: center;">
+                    <strong>💜 Этот отзыв помогает развивать канал</strong><br>
+                    <p style="margin-top: 10px;">Спасибо что слушаешь. Это очень важно для меня.</p>
+                </div>
+            </div>
+
+            <!-- РАЗДЕЛ 8: ГЛАВНОЕ -->
+            <div class="section">
+                <h2>💚 Главное</h2>
+
+                <div class="info-box">
+                    <strong>Радость, грусть и отвращение ребёнка — это не ошибка. Это информация.</strong><br><br>
+                    
+                    Когда ты валидируешь радость и разделяешь её — его мозг получает сигнал что живая энергия здорова. Что он может быть полностью собой.<br><br>
+                    
+                    Когда ты присутствуешь при его грусти без попыток её исправить — он учится что сложные чувства можно пережить в безопасности.<br><br>
+                    
+                    Когда ты уважаешь его отвращение и границы — он учится что его мнение имеет значение. Что его "нет" это не плохо. Это здорово.<br><br>
+                    
+                    <strong>Ты учишь его быть осознанным человеком прямо сейчас. Сейчас когда ему 2-5 лет.</strong>
+                </div>
+
+                <div class="success-box">
+                    <strong>И помни:</strong> Если сегодня ты подавила радость и закричала "спокойнее!" — завтра новый день. Если сегодня ребёнок весь день был грустный или привередливый — это не твоя вина. Ты делаешь максимум что можешь. И этого достаточно. Ты хороший родитель. 💜
+                </div>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p>Спасибо что вы со мной 💚</p>
+            <p style="margin-top: 30px; font-size: 1.6em; font-weight: 700; color: white;">С любовью, мама ❤️</p>
+        </div>
+    </div>
+
+    <script>
+        const API_TOKEN = '8749176572:AAHXpcb-NKVSCY1dUtXVBCvlJqDaf538i8g';
+        const CHAT_ID = '932992845';
+
+        document.getElementById('feedbackForm').addEventListener('submit', async function(e) {
+            e.preventDefault();
+
+            const helpful = document.getElementById('helpful').value.trim();
+            const change = document.getElementById('change').value.trim();
+
+            if (!helpful || !change) {
+                alert('Пожалуйста, заполни оба поля');
+                return;
+            }
+
+            const sendButton = document.getElementById('sendButton');
+            const loadingSpinner = document.getElementById('loadingSpinner');
+            
+            sendButton.disabled = true;
+            loadingSpinner.classList.add('show');
+
+            const message = `📝 ОТЗЫВ К ВЫПУСКУ 6 (Радость, Грусть и Отвращение ребёнка)\n\n` +
+                          `💡 Самая полезная техника:\n${helpful}\n\n` +
+                          `🔄 Что изменит:\n${change}`;
+
+            try {
+                const response = await fetch(`https://api.telegram.org/bot${API_TOKEN}/sendMessage`, {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                    },
+                    body: JSON.stringify({
+                        chat_id: CHAT_ID,
+                        text: message
+                    })
+                });
+
+                const data = await response.json();
+
+                if (data.ok) {
+                    loadingSpinner.classList.remove('show');
+                    document.getElementById('successMessage').classList.add('show');
+                    document.getElementById('feedbackForm').style.display = 'none';
+                    
+                    setTimeout(() => {
+                        document.getElementById('helpful').value = '';
+                        document.getElementById('change').value = '';
+                        document.getElementById('feedbackForm').style.display = 'block';
+                        document.getElementById('successMessage').classList.remove('show');
+                        sendButton.disabled = false;
+                    }, 3000);
+                } else {
+                    alert('Ошибка при отправке. Попробуй ещё раз.');
+                    loadingSpinner.classList.remove('show');
+                    sendButton.disabled = false;
+                }
+            } catch (error) {
+                console.error('Error:', error);
+                alert('Ошибка соединения. Проверь интернет и попробуй ещё раз.');
+                loadingSpinner.classList.remove('show');
+                sendButton.disabled = false;
+            }
+        });
+    </script>
+</body>
+</html>
